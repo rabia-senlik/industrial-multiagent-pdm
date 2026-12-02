@@ -1,0 +1,32 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Model Caches & Local Vector Storage
+.cache/
+qdrant_storage/
+
+# Logs, Databases & Test Outputs
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+rag_test_out*.txt
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
